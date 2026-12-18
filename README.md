@@ -9,7 +9,7 @@
 ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝
 ```
 
-*No system is safe — mais on peut le rendre plus dur à casser.*
+*No system is safe.*
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=800&color=00A6FA&center=true&vCenter=true&width=520&lines=Apprentice+Ethical+Hacker;Bug+Hunter+%E2%80%94+YesWeHack+%26+HackerOne;Agentic+AI+for+Offensive+Security;Sysadmin+%2F+Infra+%E2%80%94+always+in+the+terminal)](https://git.io/typing-svg)
 
