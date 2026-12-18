@@ -11,7 +11,7 @@
 
 *No system is safe — mais on peut le rendre plus dur à casser.*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=800&color=00A6FA&center=true&vCenter=true&width=520&lines=Pentester+%40+Thales+(alternance);Bug+Hunter+%E2%80%94+YesWeHack+%26+HackerOne;Agentic+AI+for+Offensive+Security;Sysadmin+%2F+Infra+%E2%80%94+always+in+the+terminal)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=800&color=00A6FA&center=true&vCenter=true&width=520&lines=Pentester+(alternance);Bug+Hunter+%E2%80%94+YesWeHack+%26+HackerOne;Agentic+AI+for+Offensive+Security;Sysadmin+%2F+Infra+%E2%80%94+always+in+the+terminal)](https://git.io/typing-svg)
 
 </div>
 
@@ -29,7 +29,7 @@
 > status      : root@hackee:~# hunting
 ```
 
-Ancien chauffeur poids lourd devenu autodidacte, j'ai passé deux ans côté **défense** (administration d'infrastructures sécurisées, supervision, contrôle d'accès, réseau) avant de basculer côté **offensif**. Aujourd'hui je fais du **pentest en alternance chez Thales**, je chasse des bugs sur **YesWeHack** et **HackerOne**, et je construis des **agents IA appliqués à la sécurité offensive**.
+Ancien chauffeur poids lourd devenu autodidacte, j'ai passé deux ans côté **défense** (administration d'infrastructures sécurisées, supervision, contrôle d'accès, réseau) avant de basculer côté **offensif**. Aujourd'hui je fais du **pentest en alternance** dans un grand groupe industriel, je chasse des bugs sur **YesWeHack** et **HackerOne**, et je construis des **agents IA appliqués à la sécurité offensive**.
 
 -----
 
@@ -65,7 +65,7 @@ Ancien chauffeur poids lourd devenu autodidacte, j'ai passé deux ans côté **d
 ## `$ htop` — Current Focus
 
 ```
-[████████████████████░░░░░░░░] 72%  Pentest en alternance @ Thales
+[████████████████████░░░░░░░░] 72%  Pentest en alternance
 [████████████████░░░░░░░░░░░░] 58%  Framework offensif agentique (Rust)
 [██████████████░░░░░░░░░░░░░░] 50%  Bug Bounty — YesWeHack / HackerOne
 [████████░░░░░░░░░░░░░░░░░░░░] 30%  Contenu cyber sur @hackee_fr
