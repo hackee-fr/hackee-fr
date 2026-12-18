@@ -115,8 +115,6 @@ Ancien chauffeur poids lourd devenu autodidacte, j'ai passé deux ans côté **d
 
 [![GitHub](https://img.shields.io/badge/GitHub-hackee--fr-050609?style=for-the-badge&logo=github&logoColor=00A6FA&labelColor=050609)](https://github.com/hackee-fr)
 [![Instagram](https://img.shields.io/badge/Instagram-hackee__fr-050609?style=for-the-badge&logo=instagram&logoColor=00A6FA&labelColor=050609)](https://instagram.com/hackee_fr)
-[![YesWeHack](https://img.shields.io/badge/YesWeHack-hunter-050609?style=for-the-badge&logoColor=00A6FA&labelColor=050609)](https://yeswehack.com)
-[![Email](https://img.shields.io/badge/Email-hackee.fr%40gmail.com-050609?style=for-the-badge&logo=gmail&logoColor=00A6FA&labelColor=050609)](mailto:hackee.fr@gmail.com)
 
 </div>
 
