@@ -11,7 +11,7 @@
 
 *No system is safe — mais on peut le rendre plus dur à casser.*
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=800&color=00A6FA&center=true&vCenter=true&width=520&lines=Pentester+(alternance);Bug+Hunter+%E2%80%94+YesWeHack+%26+HackerOne;Agentic+AI+for+Offensive+Security;Sysadmin+%2F+Infra+%E2%80%94+always+in+the+terminal)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3000&pause=800&color=00A6FA&center=true&vCenter=true&width=520&lines=Apprentice+Ethical+Hacker;Bug+Hunter+%E2%80%94+YesWeHack+%26+HackerOne;Agentic+AI+for+Offensive+Security;Sysadmin+%2F+Infra+%E2%80%94+always+in+the+terminal)](https://git.io/typing-svg)
 
 </div>
 
@@ -21,7 +21,7 @@
 
 ```bash
 > name        : HACKEE
-> role        : Pentester (alternance) · Bug Hunter · Content Creator
+> role        : Apprentice Ethical Hacker · Bug Hunter · Content Creator
 > focus       : Pentest · Red Team · AI Red Teaming · Agentic offensive tooling
 > background  : Administrateur d'Infrastructures Sécurisées (RNCP niv. 6) ✔
 > studying    : Mastère Expert en Cybersécurité — Pentester (RNCP niv. 7) · 2026-2028
